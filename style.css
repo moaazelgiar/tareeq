@@ -66,3 +66,4 @@ body { background: #0a3d2e; }
 .ia-chip.on { background: var(--g2); color: #fff; border-color: var(--gold); }
 .ia-brand { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 700; color: var(--gold2); font-size: 15px; letter-spacing: .5px; margin-bottom: 10px; }
 .ia-brand img { border-radius: 50%; border: 1px solid var(--gold); }
+.ia-back { background: #fff; color: #0a3d2e; border: 1px solid var(--gold); font-weight: 700; }
