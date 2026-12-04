@@ -106,13 +106,13 @@ body { background: #0a3d2e; }
 .ia-sel:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
 
 /* mushaf page lines: words spread to the full line like the printed page */
-.ia-mfit { font-size: 20px; max-width: 100%; }
-.ia-ln { display: flex; justify-content: space-between; align-items: baseline; column-gap: .1em; min-height: 2.05em; line-height: 2.05; font-family: 'IA Quran','Amiri Quran','Amiri','Noto Naskh Arabic',serif; font-size: inherit; padding: 0 2px; }
+.ia-mfit { font-size: 20px; max-width: 100%; font-family: 'Amiri Quran','IA Quran','Amiri',serif; }
+@font-face { font-family: 'Amiri Quran'; src: url(fonts/amiri-quran.woff2) format('woff2'); font-display: swap; }
+.ia-aynum { color: #c9a24b; font-size: .58em; flex: 0 0 auto; }
+.ia-ln { display: flex; justify-content: space-between; align-items: baseline; column-gap: .16em; min-height: 1.62em; line-height: 1.62; font-family: 'Amiri Quran','IA Quran','Amiri','Noto Naskh Arabic',serif; font-size: inherit; padding: 0; }
 .ia-ln.short { justify-content: flex-start; gap: .32em; }
 .ia-wd { white-space: nowrap; cursor: pointer; border-radius: 6px; }
 .ia-wd.cur { background: rgba(201,162,75,.35); }
-.ia-mfit.qcf { line-height: 1; }
-.ia-mfit.qcf .ia-ln { font-family: inherit; column-gap: .14em; line-height: 1.62; min-height: 1.62em; padding: 0; }
-.ia-mfit.qcf .ia-wd { padding: 0; }
+
 .ia-page .ia-sbanner { font-size: .8em; padding: 2px 8px; margin: 6px 0; }
 .ia-page .ia-bism2 { font-size: .95em; line-height: 1.9; }
