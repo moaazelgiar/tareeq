@@ -12,6 +12,7 @@ body { background: #0a3d2e; }
 .ia-row { display: flex; align-items: center; gap: 10px; }
 .ia-between { justify-content: space-between; }
 .ia-body { padding: 16px 14px; display: grid; gap: 14px; }
+.ia-body > * { min-width: 0; }
 .ia-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
 .ia-card h2 { margin: 0 0 8px; font-size: 17px; color: var(--g2); }
 .ia[data-theme="dark"] .ia-card h2 { color: var(--gold2); }
@@ -69,7 +70,7 @@ body { background: #0a3d2e; }
 .ia-brand img { border-radius: 50%; border: 1px solid var(--gold); }
 .ia-back { background: #fff; color: #0a3d2e; border: 1px solid var(--gold); font-weight: 700; }
 
-.ia-page { position: relative; background: #fbf6e6; color: #1c1709; border: 2px solid var(--gold); border-radius: 14px; padding: 16px 12px 12px; box-shadow: inset 0 0 0 5px #fbf6e6, inset 0 0 0 6px #e3c777; }
+.ia-page { width: 100%; max-width: 100%; box-sizing: border-box; overflow: hidden; position: relative; background: #fbf6e6; color: #1c1709; border: 2px solid var(--gold); border-radius: 14px; padding: 16px 12px 12px; box-shadow: inset 0 0 0 5px #fbf6e6, inset 0 0 0 6px #e3c777; }
 .ia-page.dk { background: #0d1f18; color: #f3ecd4; box-shadow: inset 0 0 0 5px #0d1f18, inset 0 0 0 6px #7a6330; }
 .ia-ph { display: flex; justify-content: space-between; font-size: 12px; color: #7a6330; padding: 0 8px 6px; border-bottom: 1px solid #e3c777; margin-bottom: 8px; }
 .ia-page.dk .ia-ph { color: var(--gold2); border-color: #7a6330; }
@@ -103,3 +104,15 @@ body { background: #0a3d2e; }
 
 .ia-sel { flex: 1; min-width: 0; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 13px; text-align: right; }
 .ia-sel:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+
+/* mushaf page lines: words spread to the full line like the printed page */
+.ia-mfit { font-size: 20px; max-width: 100%; }
+.ia-ln { display: flex; justify-content: space-between; align-items: baseline; column-gap: .1em; min-height: 2.05em; line-height: 2.05; font-family: 'IA Quran','Amiri Quran','Amiri','Noto Naskh Arabic',serif; font-size: inherit; padding: 0 2px; }
+.ia-ln.short { justify-content: flex-start; gap: .32em; }
+.ia-wd { white-space: nowrap; cursor: pointer; border-radius: 6px; }
+.ia-wd.cur { background: rgba(201,162,75,.35); }
+.ia-mfit.qcf { line-height: 1; }
+.ia-mfit.qcf .ia-ln { font-family: inherit; column-gap: .14em; line-height: 1.62; min-height: 1.62em; padding: 0; }
+.ia-mfit.qcf .ia-wd { padding: 0; }
+.ia-page .ia-sbanner { font-size: .8em; padding: 2px 8px; margin: 6px 0; }
+.ia-page .ia-bism2 { font-size: .95em; line-height: 1.9; }
